@@ -1,0 +1,4 @@
+# No external packages required for the basic version 
+# (If you add plotting or Excel support, add these) 
+# matplotlib==3.8.0   # optional for charts 
+# openpyxl==3.1.2     # optional for Excel export
